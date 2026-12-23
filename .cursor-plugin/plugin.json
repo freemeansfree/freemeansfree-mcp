@@ -1,0 +1,22 @@
+{
+  "name": "freemeansfree",
+  "displayName": "freemeansfree",
+  "version": "1.0.0",
+  "description": "Build and publish a free, permanent link-in-bio minisite at freemeansfree.link/<handle> with no login, no paid tier, and 0% platform cut.",
+  "author": {
+    "name": "prorookiegamer",
+    "url": "https://freemeansfree.link",
+    "email": "hello@freemeansfree.link"
+  },
+  "homepage": "https://freemeansfree.link/mcp-docs",
+  "repository": "https://github.com/freemeansfree/freemeansfree-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "link-in-bio",
+    "minisite",
+    "creator-tools",
+    "freemeansfree"
+  ],
+  "mcpServers": "./.mcp.json"
+}
