@@ -1,0 +1,10 @@
+{
+  "name": "freemeansfree",
+  "version": "1.0.0",
+  "description": "Build and publish a free, permanent link-in-bio minisite at freemeansfree.link/<handle> with no login, no paid tier, and 0% platform cut.",
+  "mcpServers": {
+    "freemeansfree": {
+      "httpUrl": "https://freemeansfree.link/mcp"
+    }
+  }
+}
